@@ -1,0 +1,14 @@
+/* Global reset (Tailwind removed) */
+html, body, #root {
+	height: 100%;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	background: #070714;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+/* Report page CSS is imported by App.js (src/styles/Report.css) */
